@@ -1,0 +1,28 @@
+profile: nextjs-frontend
+delivery_contract: sdd-delivery/v3
+
+rules:
+  repo: drivestream-lab/nextjs-bff-rules
+  ref: v0.1.6
+
+agent_skills:
+  repo: drivestream-lab/prayog-skills
+  ref: v3.0.0-rc.8
+  profile: nextjs-frontend
+  skills:
+    - ground-prd
+    - write-spec
+    - write-tests
+    - triage-item
+    - review-spec
+    - build-task
+    - review-change
+    - close-wave
+    - sign-gate
+    - check-stale
+    - eval-skill
+    - review-learnings
+    - setup-required-checks
+    - commit-workspace
+    - open-pr
+    - sync-board

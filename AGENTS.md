@@ -34,7 +34,7 @@ Anyone can re-check a step or gate the agent says passed: guide § Checking a st
 
 ### Programme board
 
-Engineering work is tracked on **[Sabha](https://github.com/orgs/sabha-mk/projects)** (org Project).
+Engineering work is tracked on **[Sabha](https://github.com/orgs/sabha-mk/projects/1)** (org Project).
 
 - SSOT: `sabha-meta/config/governance-*.yaml` → `project_board`
 - Resolve binding: `launchpad board-bind --client <id>`

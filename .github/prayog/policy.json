@@ -234,6 +234,7 @@
       "path": ".github/",
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ]
     }
@@ -243,6 +244,7 @@
       "path": "docs/spec/",
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ]
     },
@@ -250,6 +252,7 @@
       "path": "docs/incident/",
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ]
     },
@@ -257,6 +260,7 @@
       "path": ".github/workflows/",
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ]
     },
@@ -264,6 +268,7 @@
       "path": "*",
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ]
     }
@@ -272,6 +277,7 @@
     "spec": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
@@ -294,6 +300,7 @@
     "wave": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
@@ -306,6 +313,7 @@
     "integrate": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
@@ -331,6 +339,7 @@
     "release": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
@@ -341,6 +350,7 @@
     "rollout": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
@@ -351,6 +361,7 @@
     "closure": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
@@ -364,6 +375,7 @@
     "harness": {
       "decider_team": "owners",
       "deciders": [
+        "codemk47",
         "kmanoj845"
       ],
       "attesters": [],
